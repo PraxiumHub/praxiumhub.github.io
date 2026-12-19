@@ -261,6 +261,10 @@ p { margin: 0; }
 .odds td { text-align: right; color: var(--text); }
 .odds thead th { border-top: 0; padding-top: 0; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); font-weight: 600; }
 .odds thead th:last-child { text-align: right; }
+.odds h3 { margin: 26px 0 10px; font-size: 17px; }
+.odds .names td { text-align: left; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.odds .names thead th:last-child { text-align: left; }
+.odds .names th { white-space: nowrap; padding-right: 16px; vertical-align: top; }
 .odds .bar { display: block; height: 3px; margin-top: 7px; border-radius: 2px; background: linear-gradient(90deg, var(--aqua), rgba(127, 211, 208, .35)); }
 .odds tfoot td, .odds tfoot th { color: var(--faint); font-size: 14px; }
 .doc .notes { margin-top: 36px; }
