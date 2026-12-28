@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      var langs = ["en", "ko", "ja"], l;
+      try { l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang"); } catch (e) {}
+      if (langs.indexOf(l) < 0) { l = "en"; }
+      var root = document.documentElement;
+      root.lang = l;
+      if (l !== "en") {
+        root.classList.add("i18n-wait");
+        setTimeout(function () { root.classList.remove("i18n-wait"); }, 2000);
+      }
+    })();
+  </script>
+  <title data-i18n="aqua.odds.title">Colour Probabilities — Aqua Tank: Fish Aquarium Game</title>
+  <meta name="description" data-i18n-attr="content:aqua.odds.desc" content="Colour probabilities for fish sold in the Aqua Tank: Fish Aquarium Game shop.">
+  <link rel="canonical" href="https://praxiumhub.com/aqua-tank/probabilities.html">
+  <meta name="theme-color" content="#0d1b1f">
+  <link rel="icon" type="image/png" href="/favicon.png?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=10">
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="nav__inner">
+      <a class="brand" href="/" aria-label="Praxium Hub home"><span class="brand__mark" role="img" aria-label="Praxium Hub"></span></a>
+      <div class="nav__right">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" lang="en" aria-label="English">EN</button>
+          <button type="button" data-set-lang="ko" lang="ko" aria-label="한국어">KO</button>
+          <button type="button" data-set-lang="ja" lang="ja" aria-label="日本語">JA</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc">
+    <!-- English -->
+    <div class="wrap" data-lang-only="en" lang="en">
+      <p class="eyebrow">Aqua Tank: Fish Aquarium Game</p>
+      <h1>Shop colour probabilities</h1>
+      <p class="updated">Probability per fish bought · Last updated: December 28, 2026</p>
+
+      <section class="odds">
+        <h2>Guppy</h2>
+        <p class="price">Random 100 coins · Rare 500 coins</p>
+        <table class="two">
+          <thead><tr><th>Colour</th><td>Random</td><td>Rare</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>Common colours (14)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>Blue Grass</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>America Blue</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>America Green</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>America Purple</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Tuxedo Black</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Full Red</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Yellow Mickey</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Japan Blue Red Tail</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Red Mosaic</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Red Grass</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Red Lace</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Blue Lace</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Yellow Leopard</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>Pink Glass</th><td>6.43%</td><td>0%</td></tr>
+            <tr class="grp"><th>Rare colours (7)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>Blue Diamond</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>Moscow Blue</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>Moscow Green</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>Moscow Purple</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>Platinum Red Tail</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>Half Black Red</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>Koi</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr class="grp"><th>Albino (any colour)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>Total</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>Platy</h2>
+        <p class="price">Random 100 coins · Rare 500 coins</p>
+        <table class="two">
+          <thead><tr><th>Colour</th><td>Random</td><td>Rare</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>Common colours (10)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>Red Wag</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Red Coral</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Sunset</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Mickey Mouse</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Tuxedo</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Gold</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Gold Wagtail</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Blue Wagtail</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Red Mickey Mouse</th><td>9%</td><td>0%</td></tr>
+            <tr><th>Yellow Comet</th><td>9%</td><td>0%</td></tr>
+            <tr class="grp"><th>Rare colours (8)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>Salt and Pepper</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Blue Mirror</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Rainbow</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Red Calico</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Blue Mickey Mouse</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Panda Wagtail</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Gold Tuxedo Wagtail</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>Metallic Green</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr class="grp"><th>Albino (any colour)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>Total</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>Molly</h2>
+        <p class="price">Random 120 coins · Rare 600 coins</p>
+        <table class="two">
+          <thead><tr><th>Colour</th><td>Random</td><td>Rare</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>Common colours (4)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>Gold</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>Black</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>Silver</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>Dalmatian</th><td>22.5%</td><td>0%</td></tr>
+            <tr class="grp"><th>Rare colours (2)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>Creamsicle</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr><th>Platinum</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr class="grp"><th>Albino (any colour)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>Total</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>Neon Tetra</h2>
+        <p class="price">Random 60 coins · Rare 300 coins</p>
+        <table class="two">
+          <thead><tr><th>Colour</th><td>Random</td><td>Rare</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>Common colours (1)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>Neon</th><td>90%</td><td>0%</td></tr>
+            <tr class="grp"><th>Rare colours (2)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>Gold Neon</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr><th>Diamond Neon</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr class="grp"><th>Albino (any colour)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>Total</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>Clownfish</h2>
+        <p class="price">Random 120 coins · Rare 600 coins</p>
+        <table class="two">
+          <thead><tr><th>Colour</th><td>Random</td><td>Rare</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>Common colours (6)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>Ocellaris</th><td>15%</td><td>0%</td></tr>
+            <tr><th>Orange</th><td>15%</td><td>0%</td></tr>
+            <tr><th>Tomato</th><td>15%</td><td>0%</td></tr>
+            <tr><th>Pink Skunk</th><td>15%</td><td>0%</td></tr>
+            <tr><th>Orange Skunk</th><td>15%</td><td>0%</td></tr>
+            <tr><th>Yellowtail</th><td>15%</td><td>0%</td></tr>
+            <tr class="grp"><th>Rare colours (9)</th><td>10%</td><td>100%</td></tr>
+            <tr><th>Maroon</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Cinnamon</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Sebae</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Red Sea</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Allard&#x27;s</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Saddleback</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Snowflake</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Picasso</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>Platinum</th><td>1.11%</td><td>11.11%</td></tr>
+          </tbody>
+          <tfoot><tr><th>Total</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>Damselfish</h2>
+        <p class="price">Random 120 coins · Rare 600 coins</p>
+        <table class="two">
+          <thead><tr><th>Colour</th><td>Random</td><td>Rare</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>Common colours (5)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>Blue Devil</th><td>18%</td><td>0%</td></tr>
+            <tr><th>Yellowtail Blue</th><td>18%</td><td>0%</td></tr>
+            <tr><th>Azure</th><td>18%</td><td>0%</td></tr>
+            <tr><th>Lemon</th><td>18%</td><td>0%</td></tr>
+            <tr><th>Green Chromis</th><td>18%</td><td>0%</td></tr>
+            <tr class="grp"><th>Rare colours (3)</th><td>10%</td><td>100%</td></tr>
+            <tr><th>Starck&#x27;s</th><td>3.33%</td><td>33.33%</td></tr>
+            <tr><th>Domino</th><td>3.33%</td><td>33.33%</td></tr>
+            <tr><th>Humbug</th><td>3.33%</td><td>33.33%</td></tr>
+          </tbody>
+          <tfoot><tr><th>Total</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <div class="notes">
+        <h2>Notes</h2>
+        <ul>
+          <li>Random gives a common colour 90% of the time. For freshwater fish the rest is 9.8% rare colours and 0.2% albino; for saltwater fish it is 10% rare colours.</li>
+          <li>Rare always gives a rare colour. For freshwater fish there is a 1% chance of an albino instead. Saltwater fish have no albinos.</li>
+          <li>Within the common colours and within the rare colours, every colour of a species has the same chance. Percentages are rounded to two decimals.</li>
+          <li>Every colour of a species can also be obtained by breeding, without buying a fish.</li>
+          <li>Coins are earned free in the game or bought in coin packs. Google Play and the App Store show prices in your local currency.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 한국어 -->
+    <div class="wrap" data-lang-only="ko" lang="ko">
+      <p class="eyebrow">Aqua Tank: 물고기 키우기 어항</p>
+      <h1>상점 색 확률</h1>
+      <p class="updated">물고기 한 마리를 살 때의 확률 · 최종 수정일: 2026년 12월 28일</p>
+
+      <section class="odds">
+        <h2>구피</h2>
+        <p class="price">무작위 100코인 · 희귀 500코인</p>
+        <table class="two">
+          <thead><tr><th>색</th><td>무작위</td><td>희귀</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>일반 색 (14)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>블루 그라스</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>아메리카 블루</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>아메리카 그린</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>아메리카 퍼플</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>턱시도 블랙</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>풀 레드</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>옐로 미키</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>재팬 블루 레드테일</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>레드 모자이크</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>레드 그라스</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>레드 레이스</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>블루 레이스</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>옐로 레오파드</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>핑크 그라스</th><td>6.43%</td><td>0%</td></tr>
+            <tr class="grp"><th>희귀 색 (7)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>블루 다이아몬드</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>모스크바 블루</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>모스크바 그린</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>모스크바 퍼플</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>플래티넘 레드테일</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>하프 블랙 레드</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>코이</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr class="grp"><th>알비노 (모든 색)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>합계</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>플래티</h2>
+        <p class="price">무작위 100코인 · 희귀 500코인</p>
+        <table class="two">
+          <thead><tr><th>색</th><td>무작위</td><td>희귀</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>일반 색 (10)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>레드 웩</th><td>9%</td><td>0%</td></tr>
+            <tr><th>레드 코랄</th><td>9%</td><td>0%</td></tr>
+            <tr><th>노을</th><td>9%</td><td>0%</td></tr>
+            <tr><th>미키 마우스</th><td>9%</td><td>0%</td></tr>
+            <tr><th>턱시도</th><td>9%</td><td>0%</td></tr>
+            <tr><th>골드</th><td>9%</td><td>0%</td></tr>
+            <tr><th>골드 왝테일</th><td>9%</td><td>0%</td></tr>
+            <tr><th>블루 왝테일</th><td>9%</td><td>0%</td></tr>
+            <tr><th>레드 미키 마우스</th><td>9%</td><td>0%</td></tr>
+            <tr><th>옐로 코멧</th><td>9%</td><td>0%</td></tr>
+            <tr class="grp"><th>희귀 색 (8)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>솔트 앤 페퍼</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>블루 미러</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>레인보우</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>레드 캘리코</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>블루 미키 마우스</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>판다 왝테일</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>골드 턱시도 왝테일</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>메탈릭 그린</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr class="grp"><th>알비노 (모든 색)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>합계</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>몰리</h2>
+        <p class="price">무작위 120코인 · 희귀 600코인</p>
+        <table class="two">
+          <thead><tr><th>색</th><td>무작위</td><td>희귀</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>일반 색 (4)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>골드</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>블랙</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>실버</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>달마시안</th><td>22.5%</td><td>0%</td></tr>
+            <tr class="grp"><th>희귀 색 (2)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>크림시클</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr><th>플래티넘</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr class="grp"><th>알비노 (모든 색)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>합계</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>네온 테트라</h2>
+        <p class="price">무작위 60코인 · 희귀 300코인</p>
+        <table class="two">
+          <thead><tr><th>색</th><td>무작위</td><td>희귀</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>일반 색 (1)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>네온</th><td>90%</td><td>0%</td></tr>
+            <tr class="grp"><th>희귀 색 (2)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>골드 네온</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr><th>다이아몬드 네온</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr class="grp"><th>알비노 (모든 색)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>합계</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>크라운피쉬</h2>
+        <p class="price">무작위 120코인 · 희귀 600코인</p>
+        <table class="two">
+          <thead><tr><th>색</th><td>무작위</td><td>희귀</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>일반 색 (6)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>오셀라리스</th><td>15%</td><td>0%</td></tr>
+            <tr><th>오렌지</th><td>15%</td><td>0%</td></tr>
+            <tr><th>토마토</th><td>15%</td><td>0%</td></tr>
+            <tr><th>핑크 스컹크</th><td>15%</td><td>0%</td></tr>
+            <tr><th>오렌지 스컹크</th><td>15%</td><td>0%</td></tr>
+            <tr><th>옐로테일</th><td>15%</td><td>0%</td></tr>
+            <tr class="grp"><th>희귀 색 (9)</th><td>10%</td><td>100%</td></tr>
+            <tr><th>마룬</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>시나몬</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>세바에</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>레드 씨</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>알라드</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>새들백</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>스노우플레이크</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>피카소</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>플래티넘</th><td>1.11%</td><td>11.11%</td></tr>
+          </tbody>
+          <tfoot><tr><th>합계</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>담셀피쉬</h2>
+        <p class="price">무작위 120코인 · 희귀 600코인</p>
+        <table class="two">
+          <thead><tr><th>색</th><td>무작위</td><td>희귀</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>일반 색 (5)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>블루 데빌</th><td>18%</td><td>0%</td></tr>
+            <tr><th>옐로테일 블루</th><td>18%</td><td>0%</td></tr>
+            <tr><th>애저</th><td>18%</td><td>0%</td></tr>
+            <tr><th>레몬</th><td>18%</td><td>0%</td></tr>
+            <tr><th>그린 크로미스</th><td>18%</td><td>0%</td></tr>
+            <tr class="grp"><th>희귀 색 (3)</th><td>10%</td><td>100%</td></tr>
+            <tr><th>스타크</th><td>3.33%</td><td>33.33%</td></tr>
+            <tr><th>도미노</th><td>3.33%</td><td>33.33%</td></tr>
+            <tr><th>험버그</th><td>3.33%</td><td>33.33%</td></tr>
+          </tbody>
+          <tfoot><tr><th>합계</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <div class="notes">
+        <h2>안내</h2>
+        <ul>
+          <li>무작위로 사면 90% 확률로 일반 색이 나옵니다. 나머지는 담수 물고기의 경우 희귀 색 9.8%와 알비노 0.2%, 해수 물고기의 경우 희귀 색 10%입니다.</li>
+          <li>희귀로 사면 항상 희귀 색이 나옵니다. 담수 물고기는 1% 확률로 알비노가 대신 나옵니다. 해수 물고기에는 알비노가 없습니다.</li>
+          <li>같은 물고기의 일반 색끼리, 희귀 색끼리는 확률이 모두 같습니다. 확률은 소수점 둘째 자리까지 반올림해 표시합니다.</li>
+          <li>모든 색은 물고기를 사지 않고 번식으로도 얻을 수 있습니다.</li>
+          <li>코인은 게임에서 무료로 모으거나 코인 묶음으로 구매할 수 있습니다. Google Play와 App Store에는 지역 통화로 가격이 표시됩니다.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 日本語 -->
+    <div class="wrap" data-lang-only="ja" lang="ja">
+      <p class="eyebrow">Aqua Tank: Fish Aquarium Game</p>
+      <h1>ショップの色の確率</h1>
+      <p class="updated">魚を1匹購入するごとの確率 · 最終更新日:2026年12月28日</p>
+
+      <section class="odds">
+        <h2>グッピー</h2>
+        <p class="price">ランダム 100コイン · レア 500コイン</p>
+        <table class="two">
+          <thead><tr><th>色</th><td>ランダム</td><td>レア</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>通常の色 (14)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>ブルーグラス</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>アメリカンブルー</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>アメリカングリーン</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>アメリカンパープル</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>タキシードブラック</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>フルレッド</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>イエローミッキー</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>ジャパンブルー・レッドテール</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>レッドモザイク</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>レッドグラス</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>レッドレース</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>ブルーレース</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>イエローレオパード</th><td>6.43%</td><td>0%</td></tr>
+            <tr><th>ピンクグラス</th><td>6.43%</td><td>0%</td></tr>
+            <tr class="grp"><th>レアな色 (7)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>ブルーダイヤモンド</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>モスコーブルー</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>モスコーグリーン</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>モスコーパープル</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>プラチナレッドテール</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>ハーフブラックレッド</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr><th>コイ</th><td>1.4%</td><td>14.14%</td></tr>
+            <tr class="grp"><th>アルビノ(すべての色)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>プラティ</h2>
+        <p class="price">ランダム 100コイン · レア 500コイン</p>
+        <table class="two">
+          <thead><tr><th>色</th><td>ランダム</td><td>レア</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>通常の色 (10)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>レッドワグ</th><td>9%</td><td>0%</td></tr>
+            <tr><th>レッドコーラル</th><td>9%</td><td>0%</td></tr>
+            <tr><th>夕焼け</th><td>9%</td><td>0%</td></tr>
+            <tr><th>ミッキーマウス</th><td>9%</td><td>0%</td></tr>
+            <tr><th>タキシード</th><td>9%</td><td>0%</td></tr>
+            <tr><th>ゴールド</th><td>9%</td><td>0%</td></tr>
+            <tr><th>ゴールドワグテール</th><td>9%</td><td>0%</td></tr>
+            <tr><th>ブルーワグテール</th><td>9%</td><td>0%</td></tr>
+            <tr><th>レッドミッキーマウス</th><td>9%</td><td>0%</td></tr>
+            <tr><th>イエローコメット</th><td>9%</td><td>0%</td></tr>
+            <tr class="grp"><th>レアな色 (8)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>ソルト＆ペッパー</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>ブルーミラー</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>レインボー</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>レッドキャリコ</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>ブルーミッキーマウス</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>パンダワグテール</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>ゴールドタキシードワグテール</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr><th>メタリックグリーン</th><td>1.23%</td><td>12.38%</td></tr>
+            <tr class="grp"><th>アルビノ(すべての色)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>モーリー</h2>
+        <p class="price">ランダム 120コイン · レア 600コイン</p>
+        <table class="two">
+          <thead><tr><th>色</th><td>ランダム</td><td>レア</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>通常の色 (4)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>ゴールド</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>ブラック</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>シルバー</th><td>22.5%</td><td>0%</td></tr>
+            <tr><th>ダルメシアン</th><td>22.5%</td><td>0%</td></tr>
+            <tr class="grp"><th>レアな色 (2)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>クリームシクル</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr><th>プラチナ</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr class="grp"><th>アルビノ(すべての色)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>ネオンテトラ</h2>
+        <p class="price">ランダム 60コイン · レア 300コイン</p>
+        <table class="two">
+          <thead><tr><th>色</th><td>ランダム</td><td>レア</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>通常の色 (1)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>ネオン</th><td>90%</td><td>0%</td></tr>
+            <tr class="grp"><th>レアな色 (2)</th><td>9.8%</td><td>99%</td></tr>
+            <tr><th>ゴールドネオン</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr><th>ダイヤモンドネオン</th><td>4.9%</td><td>49.5%</td></tr>
+            <tr class="grp"><th>アルビノ(すべての色)</th><td>0.2%</td><td>1%</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>クマノミ</h2>
+        <p class="price">ランダム 120コイン · レア 600コイン</p>
+        <table class="two">
+          <thead><tr><th>色</th><td>ランダム</td><td>レア</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>通常の色 (6)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>カクレクマノミ</th><td>15%</td><td>0%</td></tr>
+            <tr><th>ペルクラ</th><td>15%</td><td>0%</td></tr>
+            <tr><th>ハマクマノミ</th><td>15%</td><td>0%</td></tr>
+            <tr><th>ハナビラクマノミ</th><td>15%</td><td>0%</td></tr>
+            <tr><th>セジロクマノミ</th><td>15%</td><td>0%</td></tr>
+            <tr><th>クマノミ</th><td>15%</td><td>0%</td></tr>
+            <tr class="grp"><th>レアな色 (9)</th><td>10%</td><td>100%</td></tr>
+            <tr><th>スパインチーク</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>シナモン</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>セバエクマノミ</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>ツーバンド</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>アラーズ</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>トウアカクマノミ</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>スノーフレーク</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>ピカソ</th><td>1.11%</td><td>11.11%</td></tr>
+            <tr><th>プラチナ</th><td>1.11%</td><td>11.11%</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section class="odds">
+        <h2>スズメダイ</h2>
+        <p class="price">ランダム 120コイン · レア 600コイン</p>
+        <table class="two">
+          <thead><tr><th>色</th><td>ランダム</td><td>レア</td></tr></thead>
+          <tbody>
+            <tr class="grp"><th>通常の色 (5)</th><td>90%</td><td>0%</td></tr>
+            <tr><th>ルリスズメダイ</th><td>18%</td><td>0%</td></tr>
+            <tr><th>イエローテール・ブルー</th><td>18%</td><td>0%</td></tr>
+            <tr><th>アズールダムゼル</th><td>18%</td><td>0%</td></tr>
+            <tr><th>レモンダムゼル</th><td>18%</td><td>0%</td></tr>
+            <tr><th>デバスズメダイ</th><td>18%</td><td>0%</td></tr>
+            <tr class="grp"><th>レアな色 (3)</th><td>10%</td><td>100%</td></tr>
+            <tr><th>スタークダムゼル</th><td>3.33%</td><td>33.33%</td></tr>
+            <tr><th>ミツボシクロスズメダイ</th><td>3.33%</td><td>33.33%</td></tr>
+            <tr><th>ミスジリュウキュウスズメダイ</th><td>3.33%</td><td>33.33%</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>100%</td><td>100%</td></tr></tfoot>
+        </table>
+      </section>
+
+      <div class="notes">
+        <h2>ご注意</h2>
+        <ul>
+          <li>ランダムで購入すると、90%の確率で通常の色が出ます。残りは、淡水魚ではレアな色が9.8%とアルビノが0.2%、海水魚ではレアな色が10%です。</li>
+          <li>レアで購入すると、必ずレアな色が出ます。淡水魚では、1%の確率で代わりにアルビノが出ます。海水魚にアルビノはいません。</li>
+          <li>同じ魚の通常の色どうし、レアな色どうしの確率はすべて同じです。確率は小数第2位に四捨五入して表示しています。</li>
+          <li>すべての色は、魚を購入しなくても繁殖で入手できます。</li>
+          <li>コインはゲーム内で無料で集めるほか、コインパックで購入できます。Google Play と App Store では、地域の通貨で価格が表示されます。</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span class="brand__mark brand__mark--sm" role="img" aria-label="Praxium Hub"></span>
+      <nav aria-label="Footer">
+        <a href="/" data-i18n="nav.home">Home</a>
+        <a href="/privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="/aqua-tank/probabilities.html" data-i18n="footer.odds">Probabilities</a>
+      </nav>
+      <p>© 2026 Praxium Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/js/i18n.js?v=14"></script>
+</body>
+</html>

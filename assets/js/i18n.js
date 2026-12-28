@@ -98,6 +98,8 @@
       "footer.odds": "확률 정보",
       "odds.link": "상점 등급 확률 보기 →",
       "odds.title": "등급 확률 — CS Tank: 크리스탈 새우 키우기 어항",
+      "aqua.odds.title": "색 확률 — Aqua Tank: 물고기 키우기 어항",
+      "aqua.odds.desc": "Aqua Tank: 물고기 키우기 어항 상점에서 판매하는 물고기의 색별 확률입니다.",
       "odds.desc": "CS Tank: 크리스탈 새우 키우기 어항 상점에서 판매하는 새우의 등급별 확률입니다.",
 
       "privacy.title": "개인정보처리방침 — Praxium Hub",
@@ -199,6 +201,8 @@
       "footer.odds": "確率表示",
       "odds.link": "ショップのグレード確率を見る →",
       "odds.title": "グレード確率 — CS Tank: エビ育成アクアリウム 水槽ゲーム",
+      "aqua.odds.title": "色の確率 — Aqua Tank: Fish Aquarium Game",
+      "aqua.odds.desc": "Aqua Tank: Fish Aquarium Game のショップで販売する魚の色別確率です。",
       "odds.desc": "CS Tank: エビ育成アクアリウム 水槽ゲーム のショップで販売するシュリンプのグレード別確率です。",
 
       "privacy.title": "プライバシーポリシー — Praxium Hub",
